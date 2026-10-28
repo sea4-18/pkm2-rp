@@ -1,0 +1,258 @@
+{
+  "music/custom_a_silent_momoir": {
+    "sounds": [
+      {
+        "name": "music/custom_a_silent_momoir",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_abstract_ringing": {
+    "sounds": [
+      {
+        "name": "music/custom_abstract_ringing",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_always_nether": {
+    "sounds": [
+      {
+        "name": "music/custom_always_nether",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_ambient_caves": {
+    "sounds": [
+      {
+        "name": "music/custom_ambient_caves",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_blastin_banter_battle": {
+    "sounds": [
+      {
+        "name": "music/custom_blastin_banter_battle",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_blockjitsu": {
+    "sounds": [
+      {
+        "name": "music/custom_blockjitsu",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_breathless_encounter": {
+    "sounds": [
+      {
+        "name": "music/custom_breathless_encounter",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_carnival__hub_": {
+    "sounds": [
+      {
+        "name": "music/custom_carnival__hub_",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_dead_mines": {
+    "sounds": [
+      {
+        "name": "music/custom_dead_mines",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_diggidi_dee": {
+    "sounds": [
+      {
+        "name": "music/custom_diggidi_dee",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_dungeon_drama": {
+    "sounds": [
+      {
+        "name": "music/custom_dungeon_drama",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_dwarven_mines": {
+    "sounds": [
+      {
+        "name": "music/custom_dwarven_mines",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_fires_of_fishermen": {
+    "sounds": [
+      {
+        "name": "music/custom_fires_of_fishermen",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_forsaken_village": {
+    "sounds": [
+      {
+        "name": "music/custom_forsaken_village",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_glacite_tunnels_music": {
+    "sounds": [
+      {
+        "name": "music/custom_glacite_tunnels_music",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_going_even_deeper": {
+    "sounds": [
+      {
+        "name": "music/custom_going_even_deeper",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_hallow_hallow": {
+    "sounds": [
+      {
+        "name": "music/custom_hallow_hallow",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_journey_in_the_sky": {
+    "sounds": [
+      {
+        "name": "music/custom_journey_in_the_sky",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_lava_kraken": {
+    "sounds": [
+      {
+        "name": "music/custom_lava_kraken",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_let_them_eat_cake": {
+    "sounds": [
+      {
+        "name": "music/custom_let_them_eat_cake",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_light_from_afar": {
+    "sounds": [
+      {
+        "name": "music/custom_light_from_afar",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_magetown": {
+    "sounds": [
+      {
+        "name": "music/custom_magetown",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_mythic_warfare": {
+    "sounds": [
+      {
+        "name": "music/custom_mythic_warfare",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_necron_doom": {
+    "sounds": [
+      {
+        "name": "music/custom_necron_doom",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_rift": {
+    "sounds": [
+      {
+        "name": "music/custom_rift",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_rift_mountain_top": {
+    "sounds": [
+      {
+        "name": "music/custom_rift_mountain_top",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_sky_of_trees": {
+    "sounds": [
+      {
+        "name": "music/custom_sky_of_trees",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_superior_judgement": {
+    "sounds": [
+      {
+        "name": "music/custom_superior_judgement",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_targets": {
+    "sounds": [
+      {
+        "name": "music/custom_targets",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_the_watcher": {
+    "sounds": [
+      {
+        "name": "music/custom_the_watcher",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_the_wither_king": {
+    "sounds": [
+      {
+        "name": "music/custom_the_wither_king",
+        "stream": true
+      }
+    ]
+  },
+  "music/custom_tunasandwich": {
+    "sounds": [
+      {
+        "name": "music/custom_tunasandwich",
+        "stream": true
+      }
+    ]
+  }
+}

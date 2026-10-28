@@ -1,0 +1,6 @@
+{
+	"ui.pkm2.campaign.uncompleted": "Uncompleted",
+	"ui.pkm2.campaign.completed": "Completed",
+	"ui.pkm2.campaign.section.uncompleted": "Uncompleted (%s/%s)",
+	"ui.pkm2.campaign.section.completed": "Completed (%s/%s)"
+}
