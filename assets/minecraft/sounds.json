@@ -1,4 +1,8 @@
 {
+  "entity.player.burp": {
+    "replace": true,
+    "sounds": []
+  },
   "music/custom_a_silent_momoir": {
     "sounds": [
       {
