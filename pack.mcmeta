@@ -1,6 +1,9 @@
 {
-    "pack": {
-        "pack_format": 88.0,
-        "description": "Parkour Masters II Resource Pack"
-    }
+  "pack": {
+    "description": [{"text":"ᴘᴀʀᴋᴏᴜʀ ","color":"#39FF14"},{"text":"■","color":"#1565C0"},{"text":" ᴍᴀѕᴛᴇʀѕ ","color":"#00B0FF"},{"text":"II\n","color":"#DA9100","bold":true},{"text":"▶ ","color":"dark_gray"},{"text":"ʀᴇѕᴏᴜʀᴄᴇ ᴘᴀᴄᴋ","color":"#66BB6A","underlined":true}],
+    "pack_format": 15,
+    "min_format": 15,
+    "max_format": 999,
+    "supported_formats": [15, 999]
+  }
 }
