@@ -1,0 +1,34 @@
+{
+  "campaign.finish": {
+    "sounds": ["pkm2:campaign/finish"]
+  },
+  "checkpoint": {
+    "sounds": ["pkm2:checkpoint"]
+  },
+  "death": {
+    "sounds": [
+      {"name": "pkm2:death/death1", "weight": 4},
+      {"name": "pkm2:death/death2", "weight": 2},
+      {"name": "pkm2:death/death3", "weight": 3},
+      {"name": "pkm2:death/death4", "weight": 1}
+    ]
+  },
+  "finish": {
+    "sounds": ["pkm2:finish/finish"]
+  },
+  "finish.new_pb": {
+    "sounds": ["pkm2:finish/finish_new_pb"]
+  },
+  "finish.new_wr": {
+    "sounds": ["pkm2:finish/finish_new_wr"]
+  },
+  "respawn": {
+    "sounds": ["pkm2:respawn"]
+  },
+  "start": {
+    "sounds": ["pkm2:start"]
+  },
+  "woosh": {
+    "sounds": ["pkm2:woosh"]
+  }
+}
